@@ -39,6 +39,10 @@ class Station: NSObject {
     public func getTarifs() -> [Tarif] {
         return tarifs
     }
+    // Prix du tarif pour une durée et un public donnés (nil si la station ne l'a pas)
+    public func getPrix(duree: DureeForfait, type: TypeTarif) -> Double? {
+        return tarifs.first(where: { $0.getDuree() == duree && $0.getType() == type })?.getPrix()
+    }
 }
 
 extension Station: Identifiable {

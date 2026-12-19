@@ -29,7 +29,10 @@ class StationDAO {
                 var lesTarifs: [Tarif] = []
                 if let lesTarifsMO = uneStationMO.sesTarifs as? Set<TarifMO> {
                     for unTarifMO in lesTarifsMO {
-                        lesTarifs.append(Tarif(type: unTarifMO.type ?? "", prix: unTarifMO.prix))
+                        // Conversion des chaînes stockées en enum (valeurs par défaut si inconnues)
+                        let leType = TypeTarif(rawValue: unTarifMO.type ?? "") ?? .adulte
+                        let laDuree = DureeForfait(rawValue: unTarifMO.duree ?? "") ?? .journee
+                        lesTarifs.append(Tarif(type: leType, duree: laDuree, prix: unTarifMO.prix))
                     }
                 }
                 lesTarifs.sort { $0.getPrix() < $1.getPrix() }

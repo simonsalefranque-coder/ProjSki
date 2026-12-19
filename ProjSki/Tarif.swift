@@ -8,16 +8,21 @@
 import Foundation
 
 class Tarif {
-    private var type: String
-    private var prix: Double  
+    private var type: TypeTarif      // Adulte, Étudiant, Enfant
+    private var duree: DureeForfait  // Demi-journée, Journée, Week-end, Semaine
+    private var prix: Double         // en euros
 
-    init(type: String, prix: Double) {
+    init(type: TypeTarif, duree: DureeForfait, prix: Double) {
         self.type = type
+        self.duree = duree
         self.prix = prix
     }
 
-    public func getType() -> String {
+    public func getType() -> TypeTarif {
         return type
+    }
+    public func getDuree() -> DureeForfait {
+        return duree
     }
     public func getPrix() -> Double {
         return prix
@@ -26,6 +31,6 @@ class Tarif {
 
 extension Tarif: Identifiable {
     var id: String {
-        return type
+        return duree.rawValue + "-" + type.rawValue
     }
 }

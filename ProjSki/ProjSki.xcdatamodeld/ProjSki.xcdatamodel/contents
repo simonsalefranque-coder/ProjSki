@@ -21,6 +21,7 @@
         <relationship name="sesTarifs" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="Tarif" inverseName="saStation" inverseEntity="Tarif"/>
     </entity>
     <entity name="Tarif" representedClassName=".TarifMO" syncable="YES">
+        <attribute name="duree" optional="YES" attributeType="String"/>
         <attribute name="prix" optional="YES" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
         <attribute name="type" optional="YES" attributeType="String"/>
         <relationship name="saStation" maxCount="1" deletionRule="Nullify" destinationEntity="Station" inverseName="sesTarifs" inverseEntity="Station"/>

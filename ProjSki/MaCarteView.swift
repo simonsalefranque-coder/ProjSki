@@ -11,6 +11,11 @@ import MapKit
 struct MaCarteView: View {
     var leVueModele: StationViewModele
 
+    // La station classée première dans le comparateur s'affiche en vert
+    private var nomMeilleureStation: String? {
+        return leVueModele.donneClassement().first?.getNom()
+    }
+
     var body: some View {
         Map {
             // Position de l'utilisateur
@@ -20,7 +25,7 @@ struct MaCarteView: View {
                 Marker(objStation.getNom(),
                        systemImage: "mountain.2.fill",
                        coordinate: objStation.getCoordonnee())
-                .tint(.blue)
+                .tint(objStation.getNom() == nomMeilleureStation ? .green : .blue)
             }
         }
         .mapControls {

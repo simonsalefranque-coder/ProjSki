@@ -18,6 +18,7 @@ extension TarifMO {
         return NSFetchRequest<TarifMO>(entityName: "Tarif")
     }
 
+    @NSManaged nonisolated public var duree: String?
     @NSManaged nonisolated public var prix: Double
     @NSManaged nonisolated public var type: String?
     @NSManaged nonisolated public var saStation: StationMO?
