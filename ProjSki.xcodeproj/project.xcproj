@@ -11,6 +11,14 @@
     ],
   },
   "files": [
+    { "path": "SortieMO+CoreDataClass.swift", "target-membership": [ "ProjSki/compile-sources" ] },
+    { "path": "SortieMO+CoreDataProperties.swift", "target-membership": [ "ProjSki/compile-sources" ] },
+    { "path": "StationMO+CoreDataClass.swift", "target-membership": [ "ProjSki/compile-sources" ] },
+    { "path": "StationMO+CoreDataProperties.swift", "target-membership": [ "ProjSki/compile-sources" ] },
+    { "path": "TarifMO+CoreDataClass.swift", "target-membership": [ "ProjSki/compile-sources" ] },
+    { "path": "TarifMO+CoreDataProperties.swift", "target-membership": [ "ProjSki/compile-sources" ] },
+    { "path": "VehiculeMO+CoreDataClass.swift", "target-membership": [ "ProjSki/compile-sources" ] },
+    { "path": "VehiculeMO+CoreDataProperties.swift", "target-membership": [ "ProjSki/compile-sources" ] },
     { "kind": "folder", "path": "ProjSki", "target-membership": [ "ProjSki" ] },
     {
       "kind": "group",
@@ -38,6 +46,7 @@
         "CURRENT_PROJECT_VERSION": "1",
         "ENABLE_PREVIEWS": "YES",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_KEY_NSLocationWhenInUseUsageDescription": "Pour calculer la distance jusqu'aux stations de ski",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation": "YES",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
         "INFOPLIST_KEY_UILaunchScreen_Generation": "YES",
